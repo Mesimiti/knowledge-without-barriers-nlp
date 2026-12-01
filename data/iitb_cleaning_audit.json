@@ -1,0 +1,18 @@
+{
+  "dataset": "cfilt/iitb-english-hindi",
+  "split": "train",
+  "rows_input": 1659083,
+  "rows_kept": 1378341,
+  "rows_dropped_total": 280742,
+  "retention_rate": 0.8308,
+  "dropped_empty": 6102,
+  "dropped_duplicate": 240303,
+  "dropped_length_bounds": 15447,
+  "dropped_ratio": 18890,
+  "rules": {
+    "min_words": 1,
+    "max_words": 80,
+    "max_char_ratio": 4.0,
+    "deduplicate_exact_pairs": true
+  }
+}
