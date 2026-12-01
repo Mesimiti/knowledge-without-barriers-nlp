@@ -36,7 +36,7 @@ flowchart LR
 ### Mathematical Formulation
 * **Spectral Projection:** $Z_{\text{en}} = X_{\text{en}} V_{\text{en}, :d} \in \mathbb{R}^{N \times 64}$
 * **Closed-Form Ridge Alignment ($\alpha = 1.0$):** $W_{\text{ridge}} = (Z_{\text{en}}^\top Z_{\text{en}} + \alpha I_{64})^{-1} Z_{\text{en}}^\top Z_{\text{hi}}$
-* **Vectorized Cosine Retrieval:** $\tilde{u} = \frac{u}{\|u\|_2 + \epsilon}, \quad s = \tilde{Z}_{\text{hi}} \tilde{z}_{\text{hi}}^\top \in [-1, 1]^N$
+* **Vectorized Cosine Retrieval:** $\tilde{u} = \frac{u}{\|u\|_2 + \epsilon}, \quad s = \tilde{Z}_{\text{hi}}\tilde{z}_{\text{hi}}^\top \in [-1, 1]^N$
 
 ---
 
